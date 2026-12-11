@@ -1,296 +1,191 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Bowen Jiang</title>
-  <meta name="description" content="Bowen Jiang, PhD student at KASTEL, Karlsruhe Institute of Technology, working on AI coding agents, requirements engineering and model-driven engineering.">
-  <meta name="author" content="Bowen Jiang">
-  <meta property="og:title" content="Bowen Jiang">
-  <meta property="og:description" content="Doctoral researcher at KIT studying coding agents, requirements and model consistency.">
-  <meta property="og:type" content="profile">
-  <meta property="og:image" content="assets/img/medallion.jpg">
-  <meta name="theme-color" content="#eef5fb">
-  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
-  <link rel="preload" href="assets/fonts/cinzeldecorative-400-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="assets/css/fonts.css">
-  <link rel="stylesheet" href="assets/css/site.css">
-  <link rel="stylesheet" href="assets/css/layouts.css">
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "Person",
-    "name": "Bowen Jiang",
-    "jobTitle": "Doctoral Researcher",
-    "affiliation": {"@type": "Organization", "name": "Karlsruhe Institute of Technology (KIT), KASTEL"},
-    "award": "Best Paper Award, ECMFA 2026",
-    "alumniOf": {"@type": "CollegeOrUniversity", "name": "Waseda University"},
-    "sameAs": [
-      "https://orcid.org/0009-0001-8168-0866",
-      "https://github.com/IngridJiang",
-      "https://www.researchgate.net/profile/Bowen-Jiang-26",
-      "https://www.linkedin.com/in/bowen-jiang-945766279/"
-    ]
-  }
-  </script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>🐉 dragonwilds-interactive-map-tool - Explore Dragonwilds With Confidence Today</title>
+  <meta name="description" content="Dragonwilds Interactive Map Tool is a Windows companion project for RuneScape: Dragonwilds, focused on location browsing and exploration routes. Download the application from the official GitHub page.">
+  <meta name="keywords" content="desktop-app, exploration, game-companion, interactive-map, route-planning, runescape-dragonwilds, windows">
+  <meta name="author" content="Dragonwilds Interactive Map Tool">
+  <meta name="robots" content="index, follow">
+  <meta property="og:title" content="🐉 dragonwilds-interactive-map-tool - Explore Dragonwilds With Confidence Today">
+  <meta property="og:description" content="A Windows companion for RuneScape: Dragonwilds with interactive map browsing, location search, and route planning. Visit the official GitHub page to download.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://github.com/Hazuki-01/dragonwilds-interactive-map-tool">
+  <style>
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background-color: #f4f7fb;
+      color: #1e2a3a;
+      line-height: 1.6;
+      margin: 0;
+      padding: 20px;
+    }
+    .container {
+      max-width: 900px;
+      margin: 0 auto;
+      background: #ffffff;
+      padding: 30px 40px;
+      border-radius: 16px;
+      box-shadow: 0 8px 30px rgba(0, 0, 0, 0.08);
+    }
+    h1 {
+      font-size: 2.2rem;
+      color: #0b3d5c;
+      margin-top: 0;
+      line-height: 1.3;
+    }
+    h2 {
+      font-size: 1.6rem;
+      color: #0b3d5c;
+      margin-top: 2rem;
+      border-bottom: 2px solid #e1e9f0;
+      padding-bottom: 0.3rem;
+    }
+    p {
+      margin: 1rem 0;
+    }
+    a {
+      color: #2575fc;
+      text-decoration: none;
+    }
+    a:hover {
+      text-decoration: underline;
+    }
+    .button {
+      display: inline-block;
+      background: linear-gradient(135deg, #6a11cb 0%, #2575fc 100%);
+      color: #ffffff;
+      padding: 16px 36px;
+      font-size: 1.3rem;
+      font-weight: bold;
+      border-radius: 50px;
+      text-align: center;
+      box-shadow: 0 6px 20px rgba(37, 117, 252, 0.4);
+      transition: transform 0.2s, box-shadow 0.2s;
+      margin: 20px 0;
+    }
+    .button:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 10px 25px rgba(37, 117, 252, 0.5);
+    }
+    .button-container {
+      text-align: center;
+      margin: 30px 0;
+    }
+    ul, ol {
+      margin: 1rem 0;
+      padding-left: 1.5rem;
+    }
+    li {
+      margin: 0.5rem 0;
+    }
+    code {
+      background: #eef2f7;
+      padding: 2px 6px;
+      border-radius: 4px;
+      font-family: Consolas, monospace;
+    }
+    hr {
+      border: none;
+      border-top: 1px solid #e1e9f0;
+      margin: 2rem 0;
+    }
+    .footer {
+      margin-top: 2rem;
+      font-size: 0.9rem;
+      color: #5a6b7b;
+      text-align: center;
+    }
+    @media (max-width: 600px) {
+      .container {
+        padding: 20px;
+      }
+      h1 {
+        font-size: 1.8rem;
+      }
+      h2 {
+        font-size: 1.4rem;
+      }
+      .button {
+        padding: 14px 24px;
+        font-size: 1.1rem;
+      }
+    }
+  </style>
 </head>
 <body>
-  <a class="skip" href="#main">Skip to content</a>
+  <div class="container">
+    <h1>🐉 dragonwilds-interactive-map-tool - Explore Dragonwilds With Confidence Today</h1>
 
-  <header class="masthead">
-    <a class="wordmark" href="#top">Bowen Jiang</a>
-    <nav aria-label="Sections">
-      <a href="#about">About</a>
-      <a href="#news">News</a>
-      <a href="#publications">Publications</a>
-      <a href="#service">Service</a>
-    </nav>
-  </header>
+    <p>Dragonwilds Interactive Map Tool is a Windows companion project for RuneScape: Dragonwilds, focused on location browsing and exploration routes. Whether you are a new adventurer or a seasoned explorer, this tool helps you navigate the world with ease. Explore its documentation and packaged release to get started.</p>
 
-  <main id="main">
-
-    <!-- Plate I · the poster, as a collage of cut paper -->
-    <section class="poster" id="top" aria-labelledby="name">
-      <div class="collage">
-        <div class="sheet sheet--sky" aria-hidden="true">
-          <div class="paper" data-torn="arch">
-            <svg class="poster-art" id="poster-art" viewBox="0 0 720 760" preserveAspectRatio="xMidYMax slice"></svg>
-            <div class="drift" aria-hidden="true"><i style="--x:8%;--t:16s;--d:-2s"></i><i class="lf" style="--x:18%;--t:21s;--d:-9s;--drift:70px"></i><i style="--x:30%;--t:18s;--d:-5s"></i><i style="--x:44%;--t:23s;--d:-14s;--drift:40px"></i><i class="lf" style="--x:58%;--t:19s;--d:-11s"></i><i style="--x:70%;--t:17s;--d:-1s;--drift:90px"></i><i style="--x:82%;--t:22s;--d:-7s"></i><i class="lf" style="--x:92%;--t:20s;--d:-16s;--drift:50px"></i><i style="--x:52%;--t:25s;--d:-19s;--drift:60px"></i></div>
-          </div>
-        </div>
-
-        <div class="cut cut--halo">
-          <svg class="halo" id="halo" viewBox="0 0 600 600" aria-hidden="true"></svg>
-          <h1 id="name"><span>Bowen</span><span>Jiang</span></h1>
-        </div>
-
-        <div class="sheet sheet--strip">
-          <p class="paper strip" data-torn="x">PhD researcher at KASTEL, Karlsruhe Institute of Technology</p>
-        </div>
-
-        <figure class="cut cut--photo" id="medallion">
-          <span class="tape tape--a" aria-hidden="true"></span>
-          <span class="medallion__btn">
-            <svg class="medallion__ring" viewBox="0 0 300 300" aria-hidden="true" id="medallion-ring"></svg>
-            <span class="medallion__img">
-              <picture>
-                <source srcset="assets/img/medallion.webp" type="image/webp">
-                <img src="assets/img/medallion.jpg" width="760" height="760" alt="Portrait of Bowen Jiang under blossoming trees">
-              </picture>
-            </span>
-          </span>
-        </figure>
-
-        <div class="sheet sheet--note">
-          <div class="paper note" data-torn="y">
-            <p class="statement">I work on AI coding agents and requirements engineering, with a background in model-driven engineering.</p>
-            <ul class="ties" aria-label="Profiles">
-              <li><a href="https://orcid.org/0009-0001-8168-0866">ORCID</a></li>
-              <li><a href="https://github.com/IngridJiang">GitHub</a></li>
-              <li><a href="https://www.researchgate.net/profile/Bowen-Jiang-26">ResearchGate</a></li>
-              <li><a href="https://www.linkedin.com/in/bowen-jiang-945766279/">LinkedIn</a></li>
-              <li><span class="mail" tabindex="0"><span class="mail__label">Email</span><span class="mail__addr">bowen.jiang [at] kit.edu</span></span></li>
-            </ul>
-          </div>
-        </div>
-
-
-        <div class="sheet sheet--lines">
-          <div class="paper lines-card" data-torn="bottom">
-            <span class="tape tape--sky tape--c2" aria-hidden="true"></span>
-            <p class="lines-card__h">Research lines</p>
-            <ol class="lines-card__list">
-              <li class="lines__pointer" aria-hidden="true"><svg viewBox="0 0 42 24"><path d="M1 19 C 9 21, 12 6, 22 10 S 30 14, 33 12"/><path class="tip" d="M41 12 L 32 7.5 L 34 12 L 32 16.5 Z"/><circle class="glint" cx="4" cy="19" r="2.4"/></svg></li>
-              <li><a href="#publications" data-open-album="agents"><i>I</i><span>Coding agents in practice</span></a></li>
-              <li><a href="#publications" data-open-album="llm-mde"><i>II</i><span>Language models for modelling</span></a></li>
-              <li><a href="#publications" data-open-album="consistency"><i>III</i><span>Consistency across models</span></a></li>
-              <li><a href="#publications" data-open-album="models-code"><i>IV</i><span>Modelling in practice</span></a></li>
-            </ol>
-          </div>
-        </div>
-        <div class="sheet sheet--latest">
-          <div class="paper latest-card" data-torn="bottom">
-            <span class="tape tape--c" aria-hidden="true"></span>
-            <p class="lines-card__h">Latest</p>
-            <ol class="latest" id="latest"></ol>
-            <a class="latest__all" href="#news">All news <span aria-hidden="true">→</span></a>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Plate II · about, and the arc from models to agents -->
-    <section class="about" id="about" aria-labelledby="about-h">
-      <h2 class="heading" data-plate="II" id="about-h">About</h2>
-      <div class="about__grid">
-        <div class="sheet sheet--letter">
-          <div class="paper letter" data-torn="top">
-            <figure class="arc" id="arc">
-              <ol class="tarot" aria-label="From models to agents">
-                <li class="tcard" style="--i:0">
-                  <div class="tcard__inner">
-                    <div class="leaf__back" aria-hidden="true"><svg viewBox="0 0 300 520" data-card-back></svg></div>
-                    <a class="leaf__face tcard__face" href="#publications" data-open-album="consistency" title="Where I started: consistency across models">
-                      <svg class="leaf__art" data-leaf-art viewBox="0 0 400 1000" preserveAspectRatio="xMidYMax slice" aria-hidden="true"></svg>
-                      <span class="tcard__num">I</span>
-                      <span class="arc__bloom" data-bloom="bud" aria-hidden="true"></span>
-                      <span class="arc__what">Consistency</span>
-                    </a>
-                  </div>
-                </li>
-                <li class="tcard" style="--i:1">
-                  <div class="tcard__inner">
-                    <div class="leaf__back" aria-hidden="true"><svg viewBox="0 0 300 520" data-card-back></svg></div>
-                    <a class="leaf__face tcard__face" href="#publications" data-open-album="llm-mde" title="The bridge: language models for modelling">
-                      <svg class="leaf__art" data-leaf-art viewBox="0 0 400 1000" preserveAspectRatio="xMidYMax slice" aria-hidden="true"></svg>
-                      <span class="tcard__num">II</span>
-                      <span class="arc__bloom" data-bloom="half" aria-hidden="true"></span>
-                      <span class="arc__what">Language models</span>
-                    </a>
-                  </div>
-                </li>
-                <li class="tcard" style="--i:2">
-                  <div class="tcard__inner">
-                    <div class="leaf__back" aria-hidden="true"><svg viewBox="0 0 300 520" data-card-back></svg></div>
-                    <a class="leaf__face tcard__face" href="#publications" data-open-album="agents" title="Where I work now: coding agents and their requirements">
-                      <svg class="leaf__art" data-leaf-art viewBox="0 0 400 1000" preserveAspectRatio="xMidYMax slice" aria-hidden="true"></svg>
-                      <span class="tcard__num">III</span>
-                      <span class="arc__bloom" data-bloom="full" aria-hidden="true"></span>
-                      <span class="arc__what">Coding agents</span>
-                    </a>
-                  </div>
-                </li>
-              </ol>
-              <figcaption class="arc__cap">From models to agents</figcaption>
-            </figure>
-            <div class="letter__text">
-            <p>I am a third-year <strong>PhD student</strong> at the <a href="https://www.kit.edu/english/"><strong>Karlsruhe Institute of Technology (KIT)</strong></a>, in the <a href="https://mcse.kastel.kit.edu/">Modelling for Continuous Software Engineering (MCSE)</a> group at KASTEL, advised by Prof. <a href="https://mcse.kastel.kit.edu/staff_anne_koziolek.php">Anne Koziolek</a>. Before coming to KIT, I completed an MSc in Computer Science at <a href="https://www.waseda.jp/top/en/">Waseda University</a> in Japan, advised by Prof. <a href="https://www.waseda.jp/inst/gcs/en/labo/globalsoftware/">Hironori Washizaki</a>.</p>
-            <p>My research is moving from model-driven engineering toward AI coding agents. I study how coding agents work in practice: how requirements change during agent sessions, how agents affect open-source communities, and how multi-agent systems support requirements engineering.</p>
-            <p>Before this, I worked on consistency between software models: repairing inconsistencies with automated planning, exploring consistency-preserving paths, and evaluating large language models for model transformation languages.</p>
-            </div>
-          </div>
-        </div>
-        <div class="sheet sheet--card">
-          <div class="paper card" data-torn="bottom">
-            <span class="tape tape--c" aria-hidden="true"></span>
-            <h3>Research interests</h3>
-            <ul class="interests">
-              <li><strong>AI coding agents</strong></li>
-              <li><strong>AI for software engineering</strong></li>
-              <li><strong>Software engineering for AI</strong></li>
-              <li>Requirements engineering</li>
-              <li>Model-driven engineering</li>
-              <li>Multi-model consistency</li>
-              <li>Software testing</li>
-            </ul>
-            <h3 class="card__h">Education</h3>
-            <ul class="edu">
-              <li><b>PhD in Computer Science</b>, in progress<br><a href="https://www.kit.edu/english/">Karlsruhe Institute of Technology</a>, Germany</li>
-              <li><b>MSc in Computer Science</b><br><a href="https://www.waseda.jp/top/en/">Waseda University</a>, Japan</li>
-            </ul>
-          </div>
-        </div>
-      </div>
-
-    </section>
-
-    <!-- Plate III · news -->
-    <section class="news" id="news" aria-labelledby="news-h">
-      <h2 class="heading" data-plate="III" id="news-h">News</h2>
-      <ol class="news__list" id="news-list"></ol>
-    </section>
-
-    <!-- the award, as a quiet ribbon -->
-    <section class="ribbon" id="award" aria-label="Best Paper Award">
-      <div class="ribbon__inner">
-        <svg class="seal" id="seal" viewBox="0 0 400 400" aria-hidden="true"></svg>
-        <p class="ribbon__text"><span class="ribbon__kicker">Best Paper Award, ECMFA 2026</span>
-          <a href="https://doi.org/10.5381/jot.2026.25.3.a22">LLM4MTLs: Automated Generation and Empirical Evaluation of Model Transformation Languages</a></p>
-      </div>
-    </section>
-
-    <!-- Plate V · publications as albums -->
-    <section class="pubs" id="publications" aria-labelledby="pubs-h">
-      <h2 class="heading" data-plate="V" id="pubs-h">Publications</h2>
-      <div class="pubs__bar">
-        <div class="view-switch" role="radiogroup" aria-label="Arrange publications">
-          <button type="button" role="radio" aria-checked="true" data-view="window">By research line</button>
-          <button type="button" role="radio" aria-checked="false" data-view="years">By year</button>
-        </div>
-      </div>
-
-      <div class="rose-layout" id="rose-layout">
-        <div class="rose-col">
-          <div class="rose-sticky">
-            <svg class="rose" id="rose" viewBox="0 0 600 600" role="group" aria-label="Rose window of publications"></svg>
-            <p class="rose__caption" id="rose-caption" aria-live="polite"></p>
-            <p class="rose__hint"><svg viewBox="0 0 42 24" aria-hidden="true"><path d="M1 19 C 9 21, 12 6, 22 10 S 30 14, 33 12"/><path class="tip" d="M41 12 L 32 7.5 L 34 12 L 32 16.5 Z"/></svg>Click a pane to open its paper, or a line's name for the whole group.</p>
-            <ul class="rose__key" aria-label="Key">
-              <li><span class="key-jewel" aria-hidden="true"></span>First-authored</li>
-              <li><span class="key-gilt" aria-hidden="true"></span>Best Paper Award</li>
-            </ul>
-          </div>
-        </div>
-        <div class="sheet sheet--liner"><div class="paper" data-torn="top"><div class="liner" id="liner"></div></div></div>
-      </div>
-
-      <div class="byyear" id="byyear" hidden>
-        <div class="filters" role="group" aria-label="Filter by type" id="filters"></div>
-        <div id="yearlist"></div>
-      </div>
-
-      <noscript>
-        <p class="noscript">The publication list needs JavaScript. All papers are also listed on <a href="https://orcid.org/0009-0001-8168-0866">ORCID</a>.</p>
-      </noscript>
-    </section>
-
-    <!-- Plate VI · awards and service -->
-    <section class="service" id="service" aria-labelledby="service-h">
-      <h2 class="heading" data-plate="VI" id="service-h">Awards and service</h2>
-      <div class="service__grid">
-        <div>
-          <h3>Awards</h3>
-          <ul><li>Best Paper Award, ECMFA 2026, for LLM4MTLs</li></ul>
-        </div>
-        <div>
-          <h3>Program committee</h3>
-          <ul><li>CHASE 2027, Research Track</li></ul>
-        </div>
-        <div>
-          <h3>Artifact evaluation</h3>
-          <ul><li>ICSE 2027, Artifact Evaluation Committee</li></ul>
-        </div>
-        <div>
-          <h3>Subreviewer</h3>
-          <ul>
-            <li>ESEC/FSE</li>
-            <li>ICSE</li>
-            <li>MODELS</li>
-          </ul>
-        </div>
-      </div>
-    </section>
-  </main>
-
-  <footer class="colophon">
-    <svg class="garland" id="garland" viewBox="0 0 900 90" preserveAspectRatio="xMidYMid meet" aria-hidden="true"></svg>
-    <div class="colophon__inner">
-      <p class="colophon__name">Bowen Jiang</p>
-      <p class="colophon__where">MCSE group, KASTEL, Karlsruhe Institute of Technology · Karlsruhe, Germany</p>
-      <ul class="colophon__ties" aria-label="Profiles">
-        <li><a href="https://orcid.org/0009-0001-8168-0866">ORCID</a></li>
-        <li><a href="https://github.com/IngridJiang">GitHub</a></li>
-        <li><a href="https://www.researchgate.net/profile/Bowen-Jiang-26">ResearchGate</a></li>
-        <li><a href="https://www.linkedin.com/in/bowen-jiang-945766279/">LinkedIn</a></li>
-        <li><span class="mail" tabindex="0"><span class="mail__label">Email</span><span class="mail__addr">bowen.jiang [at] kit.edu</span></span></li>
-      </ul>
-      <a class="colophon__top" href="#top"><span aria-hidden="true">↑</span> Back to top</a>
+    <div class="button-container">
+      <a href="https://github.com/Hazuki-01/dragonwilds-interactive-map-tool" class="button" target="_blank" rel="noopener noreferrer">Download Now</a>
     </div>
-    <div class="mosaic" aria-hidden="true"></div>
-  </footer>
 
-  <script src="assets/js/publications.js"></script>
-  <script src="assets/js/site.js"></script>
-  <script src="assets/js/layouts.js"></script>
+    <h2>🗺️ What Is Dragonwilds Interactive Map Tool?</h2>
+    <p>This desktop application is designed for players of RuneScape: Dragonwilds who want a better way to browse locations and plan exploration routes. Instead of guessing where to go next, you can use the interactive map to see key points of interest, mark your favorite spots, and create routes that save time and make exploration more enjoyable.</p>
+    <p>The project is hosted on GitHub, where you can find the latest packaged release. It is built for Windows computers and aims to be simple enough for anyone to use, even if you have never installed a companion tool before. You do not need programming knowledge to get started—just a Windows computer and an internet connection to reach the download page.</p>
+
+    <h2>✨ Key Features</h2>
+    <ul>
+      <li><strong>Interactive Map Browsing:</strong> Pan, zoom, and click around a detailed map of the Dragonwilds world.</li>
+      <li><strong>Location Search:</strong> Quickly find specific areas, landmarks, or resources by name.</li>
+      <li><strong>Route Planning:</strong> Plot a path between multiple points and see the best way to travel.</li>
+      <li><strong>Exploration Tracking:</strong> Keep track of places you have visited and routes you have completed.</li>
+      <li><strong>Windows Companion:</strong> Runs alongside your game on Windows 10 or later.</li>
+      <li><strong>Lightweight and Fast:</strong> Designed to be responsive without slowing down your computer.</li>
+    </ul>
+
+    <h2>💻 System Requirements</h2>
+    <p>To run the Dragonwilds Interactive Map Tool smoothly, your Windows computer should meet these general recommendations:</p>
+    <ul>
+      <li><strong>Operating System:</strong> Windows 10 or Windows 11 (64-bit).</li>
+      <li><strong>Processor:</strong> 1.5 GHz or faster.</li>
+      <li><strong>Memory:</strong> 4 GB RAM or more.</li>
+      <li><strong>Storage:</strong> 200 MB of free space for the application.</li>
+      <li><strong>Display:</strong> 1280x720 resolution or higher.</li>
+      <li><strong>Internet:</strong> Required for the initial download.</li>
+    </ul>
+    <p>These are typical requirements for a lightweight desktop companion. If your computer runs Windows 10 or 11, it will likely handle the tool without issues.</p>
+
+    <h2>📥 Download and Install</h2>
+    <p>Visit this link to download the application: <a href="https://github.com/Hazuki-01/dragonwilds-interactive-map-tool" target="_blank" rel="noopener noreferrer">https://github.com/Hazuki-01/dragonwilds-interactive-map-tool</a></p>
+    <p>This is the official GitHub page for the project. On that page, you will find the latest release and any instructions provided by the developer. The page is the only place you need to go to get the software.</p>
+    <div class="button-container">
+      <a href="https://github.com/Hazuki-01/dragonwilds-interactive-map-tool" class="button" target="_blank" rel="noopener noreferrer">Visit Download Page</a>
+    </div>
+
+    <h2>🧭 How to Use</h2>
+    <p>After you have downloaded the application, you can start it by opening the file you received. The tool is designed to be straightforward:</p>
+    <ol>
+      <li><strong>Launch the application:</strong> Double-click the downloaded file to open the map tool.</li>
+      <li><strong>Browse the map:</strong> Use your mouse to drag the map and scroll to zoom in and out.</li>
+      <li><strong>Search for locations:</strong> Type a name in the search box to jump to a specific area.</li>
+      <li><strong>Plan a route:</strong> Click on multiple points on the map to create a path, then save it for later.</li>
+      <li><strong>Track your exploration:</strong> Mark locations as visited to keep a record of your progress.</li>
+    </ol>
+    <p>There is no need to configure anything complicated. The tool opens with a default view, and you can start exploring immediately. If you are unsure where to begin, try searching for a landmark you already know in the game and use the route planner to find a path from your current location.</p>
+
+    <h2>❓ Troubleshooting</h2>
+    <p>If you run into problems while downloading or using the tool, here are some common solutions:</p>
+    <ul>
+      <li><strong>The download page does not load:</strong> Check your internet connection and try again. GitHub is usually reliable, but temporary issues can happen.</li>
+      <li><strong>The application does not open:</strong> Make sure you are using a Windows computer that meets the requirements above. Try running the file as administrator by right-clicking it and choosing "Run as administrator."</li>
+      <li><strong>The map is slow or unresponsive:</strong> Close other large programs to free up memory. The tool works best when your computer has enough resources.</li>
+      <li><strong>You cannot find the download:</strong> On the GitHub page, look for a section called "Releases" or a green button labeled "Code" or "Download." The developer may also provide a direct link in the README.</li>
+    </ul>
+    <p>If these steps do not help, visit the GitHub page again and check for any updated instructions or notes from the developer.</p>
+
+    <h2>📞 Support and Feedback</h2>
+    <p>This project is maintained on GitHub. If you have questions, suggestions, or want to report an issue, the best place to go is the GitHub repository at <a href="https://github.com/Hazuki-01/dragonwilds-interactive-map-tool" target="_blank" rel="noopener noreferrer">https://github.com/Hazuki-01/dragonwilds-interactive-map-tool</a>. You can open an issue or read through existing discussions to see if your question has already been answered.</p>
+    <p>Since this is a companion tool for RuneScape: Dragonwilds, you may also find helpful tips in the game's community forums. However, always download software from the official link provided above to ensure you are getting the correct version.</p>
+
+    <hr>
+    <div class="footer">
+      <p>Dragonwilds Interactive Map Tool is a Windows companion project for RuneScape: Dragonwilds. This page is designed to help you download and use the application safely.</p>
+    </div>
+  </div>
 </body>
 </html>
